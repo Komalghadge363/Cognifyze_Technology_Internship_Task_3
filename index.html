@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced CSS & Responsive Design</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#"><b><i>Sai Samarth Web-Tech</i></b></a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link" href="#home"><b>Home</b></a></li>
+                <li class="nav-item"><a class="nav-link" href="#about"><b>About</b></a></li>
+                <li class="nav-item"><a class="nav-link" href="#services"><b>Services</b></a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact"><b>Contact</b></a></li>
+
+                <!-- Theme Buttons -->
+                <li class="nav-item ms-3">
+                    <select id="colorTheme" class="form-select form-select-sm"
+                            aria-label="Select color theme">
+                        <option value="blue">Blue</option>
+                        <option value="purple">Purple</option>
+                        <option value="green">Green</option>
+                    </select>
+                </li>
+
+                <li class="nav-item ms-2">
+                    <button id="themeToggle" class="btn btn-sm btn-outline-light"
+                            aria-label="Toggle dark mode">🌙</button>
+                </li>
+
+                <li class="nav-item ms-2">
+                    <button id="contrastToggle" class="btn btn-sm btn-warning"
+                            aria-label="Toggle high contrast mode">HC</button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+    <div class="container text-center">
+        <h1 class="reveal"><b>Advanced CSS & Responsive UI Designing</b></h1>
+        <p class="reveal delay">
+            <h5>A modern, accessible and performance-optimized webpage</h5>
+        </p>
+        <a href="#services" class="btn btn-primary mt-3">Explore Features Here 👉 </a>
+       
+       
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section reveal">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4">
+                <img src="https://via.placeholder.com/500x300"
+                     class="img-fluid rounded shadow"
+                     loading="lazy"
+                     alt="Project overview image">
+            </div>
+            <div class="col-md-6">
+                <h2><b>About This Project</b></h2>
+                <p><h5>
+                    This task demonstrates advanced CSS styling, responsive layouts,
+                    accessibility practices, and user-centric UI customization.</h5>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="section bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 reveal"><b>Key Highlights</b></h2>
+        <div class="row g-4">
+            <div class="col-md-4 reveal">
+                <div class="service-card">
+                    <i class="bi bi-speedometer2"></i>
+                    <h5><b>Performance</b></h5>
+                    <p>Optimized assets and smooth animations.</p>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="service-card">
+                    <i class="bi bi-universal-access"></i>
+                    <h5><b>Accessibility</b></h5>
+                    <p>Keyboard-friendly and high contrast support.</p>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="service-card">
+                    <i class="bi bi-palette"></i>
+                    <h5><b>Customization</b></h5>
+                    <p>Multiple themes with saved preferences.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section bg-dark text-white reveal">
+    <div class="container">
+        <h2 class="text-center mb-4">Contact</h2>
+        <form class="contact-form mx-auto" aria-label="Contact form">
+            <label for="Name"> Enter Your Name:</label>
+            <input type="text" class="form-control mb-3" placeholder=" Enter Your Name Here" required>
+
+            <label for="Email">Enter Your Email:</label>
+            <input type="email" class="form-control mb-3" placeholder=" Enter Your Email Here" required>
+
+            <label for="Message">Enter Your Message:</label>
+            <textarea class="form-control mb-3" rows="4" placeholder=" Enter Your Message Here"></textarea><br>
+
+            <button class="btn btn-primary w-100">Send Form</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer text-center">
+    <p>© 2025 Advanced CSS Task | Designed by Komal</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+/* ================= VARIABLES ================= */
+:root {
+    --primary: #2575fc;
+    --bg-light: #ffffff;
+    --bg-dark: #121212;
+    --text-dark: #222;
+    --text-light: #ffffff;
+}
+
+/* Themes */
+.theme-blue { --primary: #2575fc; }
+.theme-purple { --primary: #6a11cb; }
+.theme-green { --primary: #1abc9c; }
+
+/* ================= GLOBAL ================= */
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg-light);
+    color: var(--text-dark);
+    scroll-behavior: smooth;
+}
+
+a:focus, button:focus {
+    outline: 3px solid var(--primary);
+}
+
+/* Navbar */
+.navbar {
+    background: rgb(12, 240, 233);
+}
+
+.nav-link::after {
+    content: "";
+    display: block;
+    height: 2px;
+    width: 0;
+    background: var(--primary);
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    background:
+        linear-gradient(-45deg, rgba(37,117,252,0.6), rgba(0,198,255,0.6)),
+        url("i2.jpg");
+    background-size: cover;
+    background-position: center;
+    animation: gradient 12s ease infinite;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Sections */
+.section { padding: 80px 0; }
+
+/* Reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Cards */
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.4s;
+}
+.service-card i {
+    font-size: 40px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Footer */
+.footer {
+    background: #111;
+    color: white;
+    padding: 15px;
+}
+
+/* Dark Mode */
+.dark {
+    background: var(--bg-dark);
+    color: var(--text-light);
+}
+.dark .service-card {
+    background: #1f1f1f;
+    color: white;
+}
+
+/* High Contrast */
+.high-contrast {
+    background: black !important;
+    color: yellow !important;
+}
+.high-contrast a,
+.high-contrast button {
+    color: yellow !important;
+}
